@@ -11,9 +11,9 @@ import os
 from pathlib import Path
 
 SENTENCE = (
-    "Turn daily check-in streaks into tiered badges that can only be minted "
-    "at 7, 30, and 100 days, so each day checked in brings the next mint "
-    "closer and a missed day resets the count."
+    "Turn daily check-in streaks into tiered badges on their profile that can "
+    "only be minted at 7, 30, and 100 days, so each check-in brings the next "
+    "badge closer and a missed day resets the streak to zero."
 )
 
 
